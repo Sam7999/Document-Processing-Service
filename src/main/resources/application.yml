@@ -1,0 +1,22 @@
+spring.application.name: document-processing-service
+
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://document-processing-audit.creygokoylec.us-east-2.rds.amazonaws.com:5432/documentdb
+    username: postgres
+    password: documentservice12345
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+logging:
+  level:
+    org.springframework.web: DEBUG
+    org.springframework.security: DEBUG
+
+jwt:
+  secret: my-super-secret-key-for-jwt-token-signing-which-is-very-secure-12345
+  expiration: 3600000
